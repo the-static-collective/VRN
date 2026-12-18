@@ -1,0 +1,23 @@
+{
+  "schema": "static-collective.whole.v0",
+  "identity": "VRN / Human First Connectivity",
+  "status": "local synthetic prototype",
+  "entry": "index.html",
+  "requirements": [
+    "Modern browser"
+  ],
+  "capabilities": [
+    "Discover curated intentions",
+    "Compose complementary offers",
+    "Rehearse independent decisions",
+    "Record simulated contribution",
+    "Export session"
+  ],
+  "limitations": [
+    "No live discovery",
+    "No real identity or permission",
+    "No payments",
+    "No physical execution",
+    "In-memory state"
+  ]
+}
