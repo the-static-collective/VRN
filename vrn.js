@@ -2,7 +2,7 @@
 (function(root){
 "use strict";
 const DOMAINS=Object.freeze(["VCN","VSN","VWN","VKN","VEN","VHN","VON"]);
-const integer=(n,min=0)=>Number.isSafeInteger(n)&&n>=min&&n<=100000000;
+const integer=(n,min=0)=>Number.isSafeInteger(n)&&n>=min&&n<=1000000;
 const copy=x=>JSON.parse(JSON.stringify(x));
 function check(ok,message){if(!ok)throw Error(message)}
 function catalog(raw){
